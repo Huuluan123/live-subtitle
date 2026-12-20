@@ -1,0 +1,11 @@
+.venv/
+.venv-1/
+__pycache__/
+*.pyc
+config.json
+.env
+models/
+*.log
+*.txt
+!requirements.txt
+!examples/*.txt

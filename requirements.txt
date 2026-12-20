@@ -1,0 +1,10 @@
+PyAudioWPatch
+numpy
+torch
+torchaudio
+faster-whisper
+google-genai
+keyring
+PyQt6
+sentencepiece
+transformers

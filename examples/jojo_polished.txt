@@ -1,0 +1,60 @@
+[2026-12-20 09:50:18] [Kira] [ja] 私の名は吉良吉影 年齢33歳
+→ Tên tôi là Kira Yoshikage, 33 tuổi.
+
+[2026-12-20 09:50:21] [Kira] [ja] 自宅は杜王町北東部の別荘地にあり
+→ Nhà tôi ở khu biệt thự phía đông bắc thị trấn Morioh,
+
+[2026-12-20 09:50:23] [Kira] [ja] 結婚はしていない
+→ và tôi chưa kết hôn.
+
+[2026-12-20 09:50:25] [Shigechi] [ja] ふん?
+→ Hả?
+
+[2026-12-20 09:50:29] [Kira] [ja] 仕事はカメユーチェーン店の会社員で
+→ Công việc của tôi là nhân viên văn phòng tại chuỗi siêu thị Kameyu,
+
+[2026-12-20 09:50:33] [Kira] [ja] 毎日遅くとも夜8時までには帰宅する
+→ và mỗi ngày tôi đều về nhà muộn nhất là 8 giờ tối.
+
+[2026-12-20 09:50:38] [Kira] [ja] タバコは吸わない 酒はたしなむ程度
+→ Tôi không hút thuốc, và rượu chỉ uống ở mức độ xã giao.
+
+[2026-12-20 09:50:43] [Kira] [ja] 夜11時には床につき必ず8時間は睡眠をとるように
+→ 11 giờ đêm tôi lên giường và luôn đảm bảo ngủ đủ 8 tiếng,
+
+[2026-12-20 09:50:48] [Kira] [ja] している 寝る前に温かいミルクを飲み
+→ uống một ly sữa ấm trước khi ngủ,
+
+[2026-12-20 09:50:52] [Kira] [ja] 20分ほどのストレッチで体をほぐしてから床につくと
+→ thư giãn cơ thể bằng 20 phút giãn cơ rồi lên giường thì
+
+[2026-12-20 09:50:55] [Kira] [ja] ほとんど朝まで熟睡さ
+→ hầu như tôi có thể ngủ say đến tận sáng.
+
+[2026-12-20 09:50:59] [Kira] [ja] 赤ん坊のように疲労やストレスを残さずに
+→ Như một đứa trẻ, không để lại chút mệt mỏi hay căng thẳng nào,
+
+[2026-12-20 09:51:04] [Kira] [ja] 朝目を覚ませるんだ 健康診断でも異常なしと言われたよ
+→ tôi thức dậy vào buổi sáng. Ngay cả khám sức khỏe cũng được bảo là hoàn toàn bình thường.
+
+[2026-12-20 09:51:08] [Shigechi] [ja] な、何を話しているんだよお前!
+→ M-Mày đang nói cái quá gì thế hả!
+
+[2026-12-20 09:51:13] [Kira] [ja] 私は常に心の平穏を願って生きている人間ということをせ
+→ Tôi là một con người luôn mong muốn sự bình yên trong tâm hồn,
+
+[2026-12-20 09:51:22] [Kira] [ja] 敵を作らない
+→ không gây thù chuốc oán với ai,
+
+[2026-12-20 09:51:26] [Kira] [ja] というのが私の社会に対する姿勢であり
+→ đó là thái độ sống của tôi đối với xã hội,
+
+[2026-12-20 09:51:30] [Kira] [ja] それが自分の幸福だということを知っている
+→ và tôi biết rằng đó chính là hạnh phúc của mình.
+
+[2026-12-20 09:51:33] [Kira] [ja] もっとも
+→ Cho dù vậy,
+
+[2026-12-20 09:51:37] [Kira] [ja] 戦ったとしても私は誰にも負けんがね
+→ dù có phải chiến đấu thì tôi cũng không thua bất cứ ai đâu.
+

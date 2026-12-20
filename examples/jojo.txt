@@ -1,0 +1,60 @@
+[2026-12-20 09:50:18] [Speaker 1] [ja] 私の名はキライオシカゲ 年齢33歳
+→ Tên tôi là kirai deer. Tôi 33 tuổi.
+
+[2026-12-20 09:50:21] [Speaker 1] [ja] 自宅は森王朝北東装置隊にあり
+→ Nhà của ông nằm trong đơn vị triều đại Mori ở phía đông bắc.
+
+[2026-12-20 09:50:23] [Speaker 1] [ja] 結婚はしていない
+→ Tôi chưa có gia đình.
+
+[2026-12-20 09:50:25] [Speaker 2] [ja] ふん?
+→ Hmm?
+
+[2026-12-20 09:50:29] [Speaker 1] [ja] 仕事は仮名言うチェーン店の会社員で
+→ Công việc của tôi là một nhân viên công ty tại một chuỗi cửa hàng
+
+[2026-12-20 09:50:33] [Speaker 1] [ja] 毎日遅くとも夜8時までには帰宅する
+→ Về nhà muộn 8 giờ mỗi ngày.
+
+[2026-12-20 09:50:38] [Speaker 1] [ja] タバコは吸わない 酒は足しなむ程度
+→ Tôi không hút thuốc. Tôi không thể uống.
+
+[2026-12-20 09:50:43] [Speaker 1] [ja] 夜11時にはとこにつき必ず8時間は睡眠をとるように
+→ Vào lúc 11 giờ đêm, anh sẽ phải ngủ 8 tiếng.
+
+[2026-12-20 09:50:48] [Speaker 1] [ja] している 寝る前に温かいミルクを飲み
+→ Tôi đang uống sữa nóng trước khi đi ngủ.
+
+[2026-12-20 09:50:52] [Speaker 1] [ja] 20分ほどのストレッチで体をほぐしてからとこにつくと
+→ Tôi đã duỗi người khoảng 20 phút, và sau đó tôi sẽ làm điều đó,
+
+[2026-12-20 09:50:55] [Speaker 1] [ja] ほとんど朝まで熟睡さ
+→ Tôi ngủ gần như cả buổi sáng.
+
+[2026-12-20 09:50:59] [Speaker 1] [ja] あかんぼうのように広やストレスを残さずに
+→ mà không để lại rộng nhất và căng thẳng nhất
+
+[2026-12-20 09:51:04] [Speaker 1] [ja] 朝目を覚ませるんだ 健康診断でも異常なしと言われたよ
+→ Sáng mai anh sẽ đánh thức em dậy. Tôi đã được nói là anh không có gì bất thường trong việc kiểm tra sức khoẻ.
+
+[2026-12-20 09:51:08] [Speaker 2] [ja] な、何を話しているんだぞお前!
+→ Anh đang nói gì vậy?
+
+[2026-12-20 09:51:13] [Speaker 1] [ja] 私は常に心の平穏を願って生きてる人間ということをせ
+→ Tôi là người luôn muốn có hoà bình trong trái tim mình.
+
+[2026-12-20 09:51:22] [Speaker 1] [ja] 作らない
+→ không làm
+
+[2026-12-20 09:51:26] [Speaker 1] [ja] というのが私の社会に対する姿勢であり
+→ Và đó là thái độ của tôi đối với xã hội.
+
+[2026-12-20 09:51:30] [Speaker 1] [ja] それが自分の幸福だということを知っている
+→ biết rằng đó là hạnh phúc của một người
+
+[2026-12-20 09:51:33] [Speaker 1] [ja] もっとも
+→ nhưng
+
+[2026-12-20 09:51:37] [Speaker 1] [ja] 戦ったとしても私は誰にも負けんがね
+→ Ngay cả khi tôi chiến đấu, tôi cũng sẽ không thua ai.
+
